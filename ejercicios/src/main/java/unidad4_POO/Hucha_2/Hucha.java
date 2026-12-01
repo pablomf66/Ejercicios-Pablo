@@ -35,15 +35,11 @@ public class Hucha {
 		}
 	}
 	
-//	public int [] getCantidadDeMonedasBilletes() {
-//		return Arrays.copyOf(dinero[1], dinero[1].length);
+//	public int getCantidad(int i) {
+//		if (i < 0 || i > 5)
+//			throw new IllegalArgumentException();
+//		return dinero[1][i];
 //	}
-	
-	public int getCantidad(int i) {
-		if (i < 0 || i > 5)
-			throw new IllegalArgumentException();
-		return dinero[1][i];
-	}
 	
 //	public int getCantidadMonedasUnEuro() {
 //		return dinero[1][0];
