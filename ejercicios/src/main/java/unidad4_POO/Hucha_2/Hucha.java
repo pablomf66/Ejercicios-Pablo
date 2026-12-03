@@ -99,7 +99,7 @@ public class Hucha {
 		for (int j = 0; j < dinero[0].length; j++) {
 			total += dinero[0][j] * dinero[1][j];
 		}
-		return total;
+		return total;   
 	}
 
 	@Override
